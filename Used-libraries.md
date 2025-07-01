@@ -6,8 +6,11 @@ Foma is a compiler, programming language, and C library for constructing finite-
 
 You can read about foma [here](https://code.google.com/archive/p/foma/)
 
-# emMorph's Three layers
+# emMorph
 
+YOu can reach emMorph's github page [https://github.com/nytud/emMorph](here)
+
+emMorph can be divided into three layers
 - Source database:
 
     - Contains morphemes, in a lexicon, with frequency information.
