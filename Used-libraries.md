@@ -2,6 +2,8 @@ huToken uses the emMorph perl library to create lexc files which are compiled in
 
 # foma
 
+Foma is a compiler, programming language, and C library for constructing finite-state automata and transducers for various uses.
+
 You can read about foma [here](https://code.google.com/archive/p/foma/)
 
 # emMorph's Three layers
