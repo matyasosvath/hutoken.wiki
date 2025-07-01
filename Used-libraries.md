@@ -8,7 +8,7 @@ You can read about foma [here](https://code.google.com/archive/p/foma/)
 
 # emMorph
 
-YOu can reach emMorph's github page [https://github.com/nytud/emMorph](here)
+YOu can reach emMorph's github page [here](https://github.com/nytud/emMorph)
 
 emMorph can be divided into three layers
 - Source database:
